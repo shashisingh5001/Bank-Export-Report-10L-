@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Bank Transaction Export</h3>
+
+<select id="type">
+    <option value="csv">CSV (Recommended)</option>
+    <option value="excel">Excel</option>
+</select>
+
+<button onclick="download()">Export</button>
+
+<script>
+function download() {
+    const type = document.getElementById("type").value;
+    window.location.href = "/export?type=" + type;
+}
+</script>
+
+</body>
+</html>
